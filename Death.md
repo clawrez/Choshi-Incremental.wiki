@@ -1,0 +1,1 @@
+Death is the first level of reset that can be executed. Initially, it requires a PPC and PPS of 10. With each death, this number doubles. The boost provided by death is calculated using the equation y = a<sup>x</sup>, where a is 2 to the power of amount of deaths, and x is 1.2. Both of these can be increased with Chōshi upgrades (coming soon).
