@@ -1,0 +1,1 @@
+Chōshi Incremental is an incremental game that explores the idea of reincarnation from a unique perspective. Use the points you earn to buy upgrades, and use those upgrades to die. Rinse and repeat to unlock more features throughout the game.
