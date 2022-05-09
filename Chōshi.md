@@ -1,0 +1,1 @@
+Chōshi is the second - and currently the highest - layer of prestige in the game. Chōshi can be done after 3 deaths.
